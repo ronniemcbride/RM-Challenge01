@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Hat Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Red Hat</h1>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#">Start here</a></li>
+          <li><a href="#">Foundations</a></li>
+          <li><a href="#">Elements</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <section class="hero">
+        <h2>Design language principles for better layouts</h2>
+        <p class="lead">Foundations are the visual and structural elements of our design system—the building blocks of all user interface elements.</p>
+      </section>
+
+      <!-- Learning card component (InstructLab) -->
+      <section class="learning-card-section" aria-label="Learning module">
+        <article class="learning-card">
+          <span class="learning-card__tag" aria-hidden="true">Product documentation</span>
+          <h2 class="learning-card__title">InstructLab 101,100 Second Intro</h2>
+          <p class="learning-card__description">A quick-hit video explaining what InstructLab is, how it works, and how developers and data scientists can use the open source project to contribute to and fine-tune Large Language Models.</p>
+          <div class="learning-card__actions">
+            <a href="#" class="learning-card__link" id="start-now-link">
+              Start now
+              <span class="learning-card__link-arrow" aria-hidden="true">→</span>
+            </a>
+            <div class="learning-card__toggle-wrap">
+              <span class="learning-card__toggle-label" id="mark-complete-label">Mark as complete</span>
+              <button type="button" role="switch" aria-checked="false" id="mark-complete-toggle" class="learning-card__toggle" aria-label="Mark as complete"></button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="cards">
+        <article class="card">
+          <h3>Color</h3>
+          <p>Unifies our brand while bringing accessibility and consistency to our digital experiences.</p>
+        </article>
+        <article class="card">
+          <h3>Grid</h3>
+          <p>Provides guidance and structure when positioning elements and components in a layout.</p>
+        </article>
+        <article class="card">
+          <h3>Spacing</h3>
+          <p>Defines fixed amounts of space between elements and makes it easy to maintain consistency.</p>
+        </article>
+        <article class="card">
+          <h3>Typography</h3>
+          <p>A system of fonts that creates hierarchies and helps guide a user through an experience.</p>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <!-- Toast for "Copied!" (Easter egg); content injected by JS -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Red Hat</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
